@@ -1,0 +1,55 @@
+{
+  "judul": "Prediksi Permintaan Telur Harian Peternakan A",
+  "model": "RandomForestRegressor",
+  "target": "Permintaan_Aktual",
+  "jumlah_data": 100,
+  "tanggal_awal": "2026-01-01",
+  "tanggal_akhir": "2026-04-10",
+  "split_training": 80,
+  "split_testing": 20,
+  "numeric_features": [
+    "Produksi_Telur",
+    "Stok_Awal",
+    "Harga_per_kg",
+    "Bulan",
+    "Akhir_Pekan"
+  ],
+  "categorical_features": [
+    "Hari",
+    "Ada_Event",
+    "Jenis_Event"
+  ],
+  "features": [
+    "Produksi_Telur",
+    "Stok_Awal",
+    "Harga_per_kg",
+    "Bulan",
+    "Akhir_Pekan",
+    "Hari",
+    "Ada_Event",
+    "Jenis_Event"
+  ],
+  "event_categories": [
+    "Hajatan Besar",
+    "Imlek",
+    "Isra Mikraj",
+    "Lebaran",
+    "Menjelang Lebaran",
+    "Nyepi & Menjelang Lebaran",
+    "Pasar Murah",
+    "Paskah",
+    "Promo Distributor",
+    "Ramadan",
+    "Tahun Baru",
+    "Tidak Ada"
+  ],
+  "metrics": {
+    "mae": 23.780799603174774,
+    "rmse": 34.96871998824579,
+    "r2": 0.5919647101421952,
+    "mape_percent": 0.4224077059358494,
+    "cv_mae_mean": 25.35523962466931,
+    "cv_mae_std": 13.667458692986365
+  },
+  "catatan": "Dataset merupakan data sintetis 100 hari berdasarkan kondisi Peternakan A. Untuk implementasi nyata, model perlu dilatih ulang menggunakan data lapangan."
+}

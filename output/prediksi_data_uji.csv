@@ -1,0 +1,21 @@
+﻿Tanggal,Hari,Jenis_Event,Permintaan_Aktual,Prediksi_Permintaan,Selisih_Absolut
+2026-03-22,Minggu,Lebaran,5770,5731,39
+2026-03-23,Senin,Tidak Ada,5544,5582,38
+2026-03-24,Selasa,Tidak Ada,5623,5581,42
+2026-03-25,Rabu,Tidak Ada,5583,5578,5
+2026-03-26,Kamis,Tidak Ada,5575,5581,6
+2026-03-27,Jumat,Tidak Ada,5570,5580,10
+2026-03-28,Sabtu,Hajatan Besar,5688,5713,25
+2026-03-29,Minggu,Tidak Ada,5582,5591,9
+2026-03-30,Senin,Tidak Ada,5579,5580,1
+2026-03-31,Selasa,Tidak Ada,5580,5580,0
+2026-04-01,Rabu,Tidak Ada,5578,5577,1
+2026-04-02,Kamis,Tidak Ada,5584,5584,0
+2026-04-03,Jumat,Paskah,5672,5694,22
+2026-04-04,Sabtu,Pasar Murah,5668,5745,77
+2026-04-05,Minggu,Paskah,5643,5740,97
+2026-04-06,Senin,Tidak Ada,5584,5576,8
+2026-04-07,Selasa,Tidak Ada,5581,5575,6
+2026-04-08,Rabu,Tidak Ada,5534,5579,45
+2026-04-09,Kamis,Tidak Ada,5591,5573,18
+2026-04-10,Jumat,Tidak Ada,5598,5573,25

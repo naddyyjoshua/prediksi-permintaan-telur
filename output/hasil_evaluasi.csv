@@ -1,0 +1,6 @@
+﻿Metrik,Nilai,Keterangan
+MAE,23.780799603174774,Rata-rata kesalahan absolut dalam jumlah butir telur.
+RMSE,34.96871998824579,Kesalahan yang memberi penalti lebih besar pada error tinggi.
+R-Squared,0.5919647101421952,Kemampuan model menjelaskan variasi target.
+MAPE (%),0.4224077059358494,Rata-rata persentase kesalahan prediksi.
+CV MAE Rata-rata,25.35523962466931,Rata-rata MAE dari TimeSeriesSplit 5 lipatan.
